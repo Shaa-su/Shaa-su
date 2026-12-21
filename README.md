@@ -12,11 +12,13 @@ I'm open to **full-stack development, IT business analysis, and related IT roles
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
+| [3D Immersive Gallery](https://3-d-immersion-gallery.vercel.app/) | Explore five projects through clickable objects on a 3D desk overlooking a rainy city. [Source code](https://github.com/Shaa-su/3D-immersion-gallery) | Next.js, TypeScript, Three.js, WebGL |
 | [Portfolio](https://www.thedon.dev/) | Interactive ASCII art and light and dark themes. | Next.js, TypeScript, CSS, Vercel |
 | [Shaasu Journal](https://github.com/Shaa-su/Shaasu-Journal) | Android journal with mood tracking and encrypted backups. | Java, XML |
 | [ArchitecturaLink](https://www.thedon.dev/#projects) | 3D architecture portfolios with live chat. *(In progress)* | Next.js, Node.js, PostgreSQL |
 | [DentalKey](https://github.com/Shaa-su/DentalKey) | Dental bookings with email confirmations. | PHP, JavaScript, HTML, CSS |
 | [HoloStream](https://github.com/Shaa-su/HoloStream) | Find Hololive members and live streams on Android. | Java, XML, Firebase, Hololive API |
+| [RolexNiMossing](https://github.com/Shaa-su/RolexniMossingv2) | Demo watch store with product filters, a shopping cart, and email confirmations. | PHP, MySQL, JavaScript, CSS |
 
 ## `~/technologies`
 
